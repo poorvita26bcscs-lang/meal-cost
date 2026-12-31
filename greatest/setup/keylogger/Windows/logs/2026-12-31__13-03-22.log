@@ -7,4 +7,7 @@ git_commit_-m_[RSHIFT]'quq[BACKSPACE]antu[BACKSPACE]ities[RSHIFT]'
 add_an_edit_option_to_modify_existing_ingredient_detailsgit_add_.
 git_commit_-m_[RSHIFT]'edir[BACKSPACE]t_option[UP]'[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]commit_-m_[RSHIFT]'edit_option[RSHIFT][RSHIFT]'
 add_a_delete_option_to_remove_unwanted_ingredient
-git_add_
+git_add_.
+git_commit_-m[RSHIFT]'del[BACKSPACE][BACKSPACE][BACKSPACE][BACKSPACE]_[RSHIFT]'delete_option[RSHIFT]'
+add_proper_validation_to_prevent_empy__fir[BACKSPACE]els_[BACKSPACE][BACKSPACE]ds__and_invalid_numerical_values
+i[BACKSPACE]git_add_
